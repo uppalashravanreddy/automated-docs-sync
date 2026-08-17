@@ -1,0 +1,1 @@
+This repo has no README, no package manifest, and no license.

@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "hooks": {
+    "beforeSubmitPrompt": [
+      {
+        "command": "python scripts/hooks/secret_guard.py",
+        "timeout": 15
+      }
+    ],
+    "beforeShellExecution": [
+      {
+        "command": "python scripts/hooks/secret_guard.py",
+        "timeout": 15
+      }
+    ]
+  }
+}
