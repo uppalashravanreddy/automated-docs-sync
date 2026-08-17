@@ -1,0 +1,12 @@
+{
+  "name": "demo-service",
+  "description": "Sample service for documentation sync tests",
+  "license": "MIT",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^4.19.0"
+  }
+}

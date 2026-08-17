@@ -1,0 +1,10 @@
+---
+description: Agentic SDLC rules for Automated Documentation Sync
+alwaysApply: true
+---
+
+# Agentic SDLC
+
+Follow the 8-phase pipeline in `.github/copilot-instructions.md`.
+Never invent documentation fields. Use `Not Found`.
+Never commit secrets. Do not merge the production PR.
